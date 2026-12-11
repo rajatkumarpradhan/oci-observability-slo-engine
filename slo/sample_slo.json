@@ -1,0 +1,19 @@
+{
+  "_comment": "SIMULATED SLO document with made-up counts, hand-written to demo the engine. Not real monitoring data.",
+  "slo": {
+    "name": "checkout-availability",
+    "objective": 99.9,
+    "window_days": 28,
+    "indicator": "availability",
+    "fast_burn": 14.4,
+    "slow_burn": 6.0
+  },
+  "observed_fast": {
+    "total_events": 5000,
+    "bad_events": 100
+  },
+  "observed_slow": {
+    "total_events": 200000,
+    "bad_events": 2000
+  }
+}
