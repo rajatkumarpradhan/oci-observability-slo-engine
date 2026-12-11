@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars and fill with your own values. terraform.tfvars is gitignored.
+tenancy_ocid     = "ocid1.tenancy.oc1..exampleplaceholder"
+region           = "ap-mumbai-1"
+compartment_ocid = "ocid1.compartment.oc1..exampleplaceholder"
+alarm_email      = "ops@example.com"
+metric_namespace = "oci_lbaas"
+error_metric     = "HttpResponses5xx"
+fast_threshold   = 14.4
+slow_threshold   = 6.0
